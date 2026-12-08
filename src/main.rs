@@ -21,7 +21,7 @@ fn main() {
         }
 
         if user_input.is_empty() {
-            // if input is empty display a error messagem and continue loop
+            // if input is empty display a error message and continue loop
             println!("cannot be empty!");
             continue;
         }
